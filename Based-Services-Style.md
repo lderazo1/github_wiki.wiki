@@ -1,4 +1,4 @@
-# Tema 1: Estilos Arquitectónicos
+# Tema 1: Estilo arquitectónico basado en servicios
 [![made-with-Markdown](https://img.shields.io/badge/Made%20with-Markdown-1f425f.svg)](http://github.com)
 ## Definición
 
