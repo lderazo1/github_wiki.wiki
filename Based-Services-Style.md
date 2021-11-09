@@ -1,84 +1,18 @@
 # Estilo Arquitectónico basado en Servicios
 [![made-with-Markdown](https://img.shields.io/badge/Made%20with-Markdown-1f425f.svg)](http://github.com)
 
-![image](https://user-images.githubusercontent.com/38108783/140975442-ed6c0afd-1e62-4c5a-8748-ac9074f6ac34.png)
-
 ## Fundamentos
 
 > La arquitectura basada en servicios, es considerada un punto intermedio entre la arquitectura orientada a servicios y los microservicios
-<br>
-Los estilos arquitectónicos nos dicen, a grandes rasgos, cómo organizar nuestro código. Es el nivel más alto de granularidad y especifica capas, módulos de alto nivel de la aplicación y cómo esos módulos y capas interactúan entre sí, las relaciones entre ellos. Es de vital importancia hacer uso de un estilo que se encuentre disponible y sea popular en la industria del software, por lo que es necesario entender qué estilo de arquitectura en particular será apropiado para su proyecto. La suigiente tabla muestra una clasificación de algunos estilos arquitectónicos existentes:
 
+Las arquitecturas distribuidas suelen presentar un desacoplamiento a nivel de componentes; consideramos el siguiente conjunto de estilos de arquitectura, comenzando por la arquitectura basada en servicios que se muestra a continuación
 
-### Tabla 1: Clasificación estilos arquitectónicos
-<br>
+![image](https://user-images.githubusercontent.com/38108783/140975442-ed6c0afd-1e62-4c5a-8748-ac9074f6ac34.png)
+<br>**_Figura 1.1: Esquema arquitectura basada en servicios_**
 
-<!--HTML_section-->
-<table>
-<thead>
-  <tr>
-    <th>Aplicación</th>
-    <th>Estilo Arquitectónico</th>
-  </tr>
-</thead>
-<tbody>
-  <tr>
-    <td rowspan="3">Memoria compartida</td>
-    <td>Blackboard</td>
-  </tr>
-  <tr>
-    <td>Centrado en los datos</td>
-  </tr>
-  <tr>
-    <td>Basado en reglas</td>
-  </tr>
-  <tr>
-    <td rowspan="4">Sistema distribuido</td>
-    <td>Cliente-servidor</td>
-  </tr>
-  <tr>
-    <td>Arquitectura basada en el espacio</td>
-  </tr>
-  <tr>
-    <td>Peer-to-peer</td>
-  </tr>
-  <tr>
-    <td>Orientado al servicios</td>
-  </tr>
-  <tr>
-    <td rowspan="2">Mensajería</td>
-    <td>Dirigido por eventos</td>
-  </tr>
-  <tr>
-    <td>Mensajería asíncrona</td>
-  </tr>
-  <tr>
-    <td rowspan="3">Estructura</td>
-    <td>Basado en componentes</td>
-  </tr>
-  <tr>
-    <td>Basado en aplicaciones monolíticas</td>
-  </tr>
-  <tr>
-    <td>Multicapas</td>
-  </tr>
-  <tr>
-    <td rowspan="2">Sistema Adaptable</td>
-    <td>MIcrokernel</td>
-  </tr>
-  <tr>
-    <td>Reflection</td>
-  </tr>
-  <tr>
-    <td rowspan="2">Sistemas Modernos</td>
-    <td>Arquitectura for Grid Computing</td>
-  </tr>
-  <tr>
-    <td>Arquitectura Multi-Tenancy</td>
-  </tr>
-</tbody>
-</table>
-<!--END HTML_section-->
+<br>Aunque los servicios individuales modelan el aislamiento común en los microservicios, la arquitectura sigue utilizando una única base de datos relacional, lo que hace que su arquitectura tenga una puntuación cuántica de uno.
+Cuando nos referimos a la arquitectura basada en servicios, no nos referimos a una arquitectura genérica basada en servicios, sino a un estilo específico de arquitectura híbrida que sigue una estructura distribuida en macro capas que consiste en una interfaz de usuario desplegada por separado, servicios remotos de granularidad gruesa desplegados por separado y una base de datos monolítica.
 
-_**Un estilo arquitectónico se puede implementar de varias maneras, con un entorno técnico específico, políticas, marcos o prácticas específicas.**_
+### Beneficios
 
+Las arquitecturas basadas en servicios son objetivos comunes cuando se reestructuran las arquitecturas monolíticas, ya que permiten la descomposición sin alterar los esquemas de las bases de datos y los puntos de integración existentes. En el capítulo 5 se tratan los patrones de descomposición.
