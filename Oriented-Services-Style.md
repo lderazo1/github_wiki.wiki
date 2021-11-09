@@ -1,18 +1,17 @@
-# Estilo Arquitectónico Orientado a Servicios
+# Estilo Arquitectónico Orientado a Servicios (SOA)
 [![made-with-Markdown](https://img.shields.io/badge/Made%20with-Markdown-1f425f.svg)](http://github.com)
 
 ## Fundamentos
 
-> La arquitectura basada en servicios, es considerada un punto intermedio entre la arquitectura orientada a servicios y los microservicios
+> Una arquitectura orientada a servicios es un conjunto de componentes que pueden ser invocados y cuyas descripciones de interfaz pueden ser publicadas y descubiertas
 
-Las arquitecturas distribuidas suelen presentar un desacoplamiento a nivel de componentes; consideramos el siguiente conjunto de estilos de arquitectura, comenzando por la arquitectura basada en servicios que se muestra a continuación
+ SOA es un estilo arquitectónico cuyo objetivo es lograr un acoplamiento débil entre los agentes de software que interactúan. Un servicio es una unidad de trabajo realizada por un proveedor de servicios para lograr los resultados finales deseados por un consumidor de servicios. Tanto el proveedor como el consumidor son roles desempeñados por agentes de software en nombre de sus propietarios. La siguiente figura demuestra su funcionamiento
 
-![image](https://user-images.githubusercontent.com/38108783/140975442-ed6c0afd-1e62-4c5a-8748-ac9074f6ac34.png)
-<br>**_Figura 1.1: Esquema arquitectura basada en servicios_**
+![image](https://user-images.githubusercontent.com/38108783/140980021-1b9809f0-0cc8-4f68-90fc-e60e178755ec.png)
+<br>**_Figura 1.1: Esquema arquitectura orientada a servicios_**
 
-<br>Aunque los servicios individuales modelan el aislamiento común en los microservicios, la arquitectura sigue utilizando una única base de datos relacional, lo que hace que su arquitectura tenga una puntuación cuántica de uno.
-Cuando nos referimos a la arquitectura basada en servicios, no nos referimos a una arquitectura genérica basada en servicios, sino a un estilo específico de arquitectura híbrida que sigue una estructura distribuida en macro capas que consiste en una interfaz de usuario desplegada por separado, servicios remotos de granularidad gruesa desplegados por separado y una base de datos monolítica.
+<br>La arquitectura orientada a servicios (SOA) es un concepto de arquitectura de software que define el uso de servicios para apoyar los requisitos de negocio. En una SOA, los recursos se ponen a disposición de otros participantes en la red como servicios independientes a los que se accede de forma estandarizada. La mayoría de las definiciones de SOA identifican el uso de servicios web (utilizando SOAP, WSDL y UDDI) en su implementación; sin embargo, es posible implementar SOA utilizando cualquier tecnología basada en servicios. 
 
 ### Beneficios
 
-Las arquitecturas basadas en servicios son objetivos comunes cuando se reestructuran las arquitecturas monolíticas, ya que permiten la descomposición sin alterar los esquemas de las bases de datos y los puntos de integración existentes. En el capítulo 5 se tratan los patrones de descomposición.
+A diferencia de las arquitecturas tradicionales orientadas a objetos, las SOA se componen de servicios de negocio poco unidos y altamente interoperables.
