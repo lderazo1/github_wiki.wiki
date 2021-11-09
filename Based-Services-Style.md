@@ -1,8 +1,11 @@
-# Tema 1: Estilo arquitectónico basado en servicios
+# Estilo Arquitectónico basado en Servicios
 [![made-with-Markdown](https://img.shields.io/badge/Made%20with-Markdown-1f425f.svg)](http://github.com)
-## Definición
 
-> Los estilos arquitectónicos definen la forma de organizar los componentes del sistema para poder construir un sistema completo y cumplir los requisitos del cliente
+![image](https://user-images.githubusercontent.com/38108783/140975442-ed6c0afd-1e62-4c5a-8748-ac9074f6ac34.png)
+
+## Fundamentos
+
+> La arquitectura basada en servicios, es considerada un punto intermedio entre la arquitectura orientada a servicios y los microservicios
 <br>
 Los estilos arquitectónicos nos dicen, a grandes rasgos, cómo organizar nuestro código. Es el nivel más alto de granularidad y especifica capas, módulos de alto nivel de la aplicación y cómo esos módulos y capas interactúan entre sí, las relaciones entre ellos. Es de vital importancia hacer uso de un estilo que se encuentre disponible y sea popular en la industria del software, por lo que es necesario entender qué estilo de arquitectura en particular será apropiado para su proyecto. La suigiente tabla muestra una clasificación de algunos estilos arquitectónicos existentes:
 
