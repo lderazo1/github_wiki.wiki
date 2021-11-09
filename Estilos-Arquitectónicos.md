@@ -1,5 +1,5 @@
 # Tema 1: Estilos Arquitectónicos
-
+[![Watch the video](https://img.youtube.com/vi/nTQUwghvy5Q/default.jpg)](https://youtu.be/nTQUwghvy5Q)
 ## Definición
 
 > Los estilos arquitectónicos definen la forma de organizar los componentes del sistema para poder construir un sistema completo y cumplir los requisitos del cliente
@@ -76,4 +76,6 @@ Los estilos arquitectónicos nos dicen, a grandes rasgos, cómo organizar nuestr
 </tbody>
 </table>
 <!--END HTML_section-->
+
+_**Un estilo arquitectónico se puede implementar de varias maneras, con un entorno técnico específico, políticas, marcos o prácticas específicas.**_
 
