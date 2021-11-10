@@ -15,4 +15,4 @@ Cuando nos referimos a la arquitectura basada en servicios, no nos referimos a u
 
 ### Beneficios
 
-Las arquitecturas basadas en servicios son objetivos comunes cuando se reestructuran las arquitecturas monolíticas, ya que permiten la descomposición sin alterar los esquemas de las bases de datos y los puntos de integración existentes. En el capítulo 5 se tratan los patrones de descomposición.
+Las arquitecturas basadas en servicios son objetivos comunes cuando se reestructuran las arquitecturas monolíticas, ya que permiten la descomposición sin alterar los esquemas de las bases de datos y los puntos de integración existentes.
